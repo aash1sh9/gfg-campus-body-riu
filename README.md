@@ -91,6 +91,14 @@ My responsibilities included:
 * GitHub Pages deployment
 
 ---
+## Contributing
+
+We welcome contributions from students interested in technology and open source.
+
+1. Fork this repository.
+2. Create a new branch.
+3. Make your changes.
+4. Submit a pull request for review.
 
 ## Recruitment Domains
 
