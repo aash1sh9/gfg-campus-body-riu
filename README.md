@@ -318,3 +318,8 @@ AI • Agents • Automation • Backend Systems • Communities
 <p align="center">
   GfG Campus Body – RIU
 </p>
+## About This Repository
+
+This repository supports the GeeksforGeeks Campus Body at Rungta International Skills University (RISU).
+
+It serves as a space for our student community to share resources, collaborate, and contribute to technical initiatives.
